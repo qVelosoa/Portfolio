@@ -922,7 +922,7 @@
         <h2 data-i18n="about_title">À propos</h2>
         <div class="about-content">
             <div class="about-text">
-                <p data-i18n="about_p1"> Jeune professionnel en début de carrière dans le domaine de l'informatique, je m'intéresse particulièrement aux <strong> infrastructures systèmes et réseaux. </strong> ainsi qu'à la <strong> cybersécurité. </strong> </p>
+                <p data-i18n="about_p1"> Jeune professionnel en début de carrière dans le domaine de l'informatique, je m'intéresse particulièrement aux <strong> infrastructures systèmes et réseaux </strong> ainsi qu'à la <strong> cybersécurité. </strong> </p>
                 <p data-i18n="about_p2"> Passionné par les nouvelles technologies et le fonctionnement des environnements informatiques, j'aime comprendre, concevoir, administrer et sécuriser les systèmes qui composent les infrastructures informatiques d'aujourd'hui.</p>
                 <p data-i18n="about_p3"> Mon parcours me permet de développer progressivement mes compétences dans des domaines tels que l'administration systèmes et réseaux, la gestion des infrastructures, la virtualisation, la supervision et la sécurité informatique.</p>
                 <p data-i18n="about_p4"> Curieux, rigoureux et motivé, j'accorde une importance particulière à l'apprentissage continu, à la veille technologique et à la mise en pratique de mes connaissances à travers différents projets et expérimentations. </p>
@@ -1204,10 +1204,10 @@
         <div class="cv-content">
             <p data-i18n="cv_desc">Vous pouvez consulter ou télécharger mon CV en cliquant sur les boutons ci-dessous.</p>
             <div class="cv-buttons">
-                <a href="https://drive.google.com/file/d/1sDhjWJvQAJ-TKtwC9GcFVWDw1-PmGwP6/view?usp=sharing" target="_blank" class="cv-btn view-btn" data-i18n="cv_view">
+                <a href="https://drive.google.com/file/d/1olOz0FbqqEn72gTH-8InjoKn0Pgzc72Q/view?usp=sharing" target="_blank" class="cv-btn view-btn" data-i18n="cv_view">
                     👁️ Consulter le CV
                 </a>
-                <a href="https://drive.google.com/uc?export=download&id=1sDhjWJvQAJ-TKtwC9GcFVWDw1-PmGwP6" download class="cv-btn download-btn" data-i18n="cv_download">
+                <a href="https://drive.google.com/uc?export=download&id=1olOz0FbqqEn72gTH-8InjoKn0Pgzc72Q" download class="cv-btn download-btn" data-i18n="cv_download">
                     📥 Télécharger le CV
                 </a>
             </div>
@@ -1341,7 +1341,7 @@
 
         // À propos
         about_title:      "À propos",
-        about_p1:         "Jeune professionnel en début de carrière dans le domaine de l'informatique, je m'intéresse particulièrement aux infrastructures systèmes et réseaux ainsi qu'à la cybersécurité.",
+        about_p1:         "Jeune professionnel en début de carrière dans le domaine de l'informatique, je m'intéresse particulièrement aux <strong> infrastructures systèmes et réseaux </strong> ainsi qu'à la <strong> cybersécurité. </strong>",
         about_p2:         "Passionné par les nouvelles technologies et le fonctionnement des environnements informatiques, j'aime comprendre, concevoir, administrer et sécuriser les systèmes qui composent les infrastructures informatiques d'aujourd'hui.",
         about_p3:         "Mon parcours me permet de développer progressivement mes compétences dans des domaines tels que l'administration systèmes et réseaux, la gestion des infrastructures, la virtualisation, la supervision et la sécurité informatique.",
         about_p4:         "Curieux, rigoureux et motivé, j'accorde une importance particulière à l'apprentissage continu, à la veille technologique et à la mise en pratique de mes connaissances à travers différents projets et expérimentations.",
@@ -1444,7 +1444,7 @@
         placeholder_message: "Votre message ici ...",
 
         // Footer
-        footer_copy: "© 2026 Quentin Charron • Tous droits réservés",
+        footer_copy: "© 2027 Quentin Charron • Tous droits réservés",
     },
 
     en: {
@@ -1465,7 +1465,7 @@
 
         // About
         about_title:      "About",
-        about_p1:         "As a young professional starting out in the IT field, I am particularly interested in system and network infrastructures as well as cybersecurity.",
+        about_p1:         "As a young professional starting out in the IT field, I am particularly interested in <strong> system and network infrastructures </strong> as well as <strong> cybersecurity. </strong>",
         about_p2:         "Passionate about new technologies and the functioning of IT environments, I like to understanding, designing, administering and securing systems that make up today’s IT infrastructures.",
         about_p3:         "My formation allows me to gradually develop my skills in areas such as systems and network administration, infrastructure management, virtualization, supervision, and IT security.",
         about_p4:         "Curious, rigorous and motivated, I place particular importance on continuous learning, technological monitoring and the application of my knowledge through various projects and experiments.",
@@ -1575,7 +1575,7 @@
         placeholder_message: "Your message here ...",
 
         // Footer
-        footer_copy: "© 2026 Quentin Charron • All rights reserved",
+        footer_copy: "© 2027 Quentin Charron • All rights reserved",
     }
 };
 
@@ -1586,7 +1586,7 @@ function applyTranslations(lang) {
     document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
         if (translations[lang][key]) {
-            el.textContent = translations[lang][key];
+            el.innerHTML = translations[lang][key];
         }
     });
 
